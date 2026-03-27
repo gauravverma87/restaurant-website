@@ -1,0 +1,1032 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <i class="bi bi-fork-knife"></i>
+        <h1 class="sitename">GurwaRestaurant</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#booking">Book a Table</a></li>
+          <li><a href="#chefs">Chefs</a></li>
+          <li><a href="#events">Events</a></li>
+          <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#">Dropdown 1</a></li>
+              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="#">Deep Dropdown 1</a></li>
+                  <li><a href="#">Deep Dropdown 2</a></li>
+                  <li><a href="#">Deep Dropdown 3</a></li>
+                  <li><a href="#">Deep Dropdown 4</a></li>
+                  <li><a href="#">Deep Dropdown 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Dropdown 2</a></li>
+              <li><a href="#">Dropdown 3</a></li>
+              <li><a href="#">Dropdown 4</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted d-none d-sm-block" href="#booking">Book a Table</a>
+
+    </div>
+  </header>
+    <Section class="banner">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="right-banner">
+                        <span>Reservations Open</span>
+                        <h1>Savor the Moment, One Bite at a Time</h1>
+                        <p>Discover a journey of flavors at our exquisite restaurant. Immerse yourself in a delightful
+                            dining experience crafted with passion and precision.</p>
+                        <p class="mb-4"><i class="bi bi-alarm"></i> Open Daily: 11am - 10pm</p>
+                        <div class="btn-group">
+                            <a href="#booking" class="btn btn-book">Book a Table</a>
+                            <a href="#menu" class="btn btn-menu">Explore Our Menu</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="left-banner">
+                        <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active" data-bs-interval="10000">
+                                    <img src="misc-square-1.webp" class="rounded d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item" data-bs-interval="2000">
+                                    <img src="misc-square-2.webp" class="rounded d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="misc-square-3.webp" class="rounded d-block w-100" alt="...">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="social-links">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+    </Section>
+    <section class="about" Id="about">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <h2>Our Culinary Journey</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros
+                        elementum tristique.</p>
+                    <p>Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut commodo diam libero vitae
+                        erat. Aenean faucibus nibh et justo cursus id rutrum lorem imperdiet. Nunc ut sem vitae
+                        risustristique pos uere. Interdum et malesuada fames ac ante ipsum primis in faucibus.</p>
+                    <div class="chef-signature mt-4">
+                        <div class="row align-items-center">
+                            <div class="col-auto">
+                                <img src="chef-1.webp" class="chef-avatar rounded-circle" alt="Chef Portrait">
+                            </div>
+                            <div class="col">
+                                <p class="chef-message mb-2">"Cooking is a language through which all the following
+                                    properties may be expressed: harmony, creativity, happiness, beauty, poetry,
+                                    complexity, magic, humor, provocation and culture."</p>
+                                <p class="chef-name">Executive Chef</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="about-image-wrapper">
+                        <img src="showcase-4.webp" class="img-fluid main-image shadow" alt="Restaurant Interior">
+                        <img src="showcase-2.webp" class="img-fluid accent-image shadow" alt="Chef Preparing Food">
+                        <span
+                            class="establishment-year d-flex align-items-center justify-content-center text-center">Est.
+                            2005</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="cards-sec">
+        <div class="container">
+            <div class="row mt-5 pt-4 features-section">
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="bi bi-award"></i>
+                        </div>
+                        <h4>Award Winning</h4>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="bi bi-egg-fried"></i>
+                        </div>
+                        <h4>Fresh Ingredients</h4>
+                        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h4>Expert Team</h4>
+                        <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="bi bi-heart"></i>
+                        </div>
+                        <h4>Cooked with Love</h4>
+                        <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                            commodo.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-3">
+                <div class="col-lg-12" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stats-container">
+                        <div class="stat-item">
+                            <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="15"
+                                    data-purecounter-duration="0" class="purecounter">15</span>+</span>
+                            <p class="stat-label">Years Experience</p>
+                        </div>
+
+                        <div class="stat-item">
+                            <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="5"
+                                    data-purecounter-duration="0" class="purecounter">5</span></span>
+                            <p class="stat-label">Expert Chefs</p>
+                        </div>
+
+                        <div class="stat-item">
+                            <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="3"
+                                    data-purecounter-duration="0" class="purecounter">3</span></span>
+                            <p class="stat-label">Culinary Awards</p>
+                        </div>
+
+                        <div class="stat-item">
+                            <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="15000"
+                                    data-purecounter-duration="0" class="purecounter">15000</span>+</span>
+                            <p class="stat-label">Happy Customers</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="menu" class="menu py-5">
+
+        <div class="container text-center mb-5" data-aos="fade-up">
+            <h2 class="fw-bold">Our Menu</h2>
+            <p>Explore our delicious dishes</p>
+        </div>
+
+        <div class="container">
+
+            <!-- Tabs -->
+            <ul class="nav nav-pills justify-content-center mb-4" id="menuTabs">
+                <li class="nav-item">
+                    <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#all">All</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#starters">Starters</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#main">Main</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#dessert">Desserts</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#drinks">Drinks</button>
+                </li>
+            </ul>
+
+            <!-- Tab Content -->
+            <div class="tab-content">
+
+                <!-- All -->
+                <div class="tab-pane fade show active" id="all">
+                    <div class="row g-4">
+                        <!-- item -->
+                        <div class="col-md-6" data-aos="fade-up">
+                            <div class="menu-card">
+                                <img src="starter-2.webp">
+                                <div>
+                                    <h5>Bruschetta Trio</h5>
+                                    <p>Fresh toppings starter</p>
+                                    <span>$8.95</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="menu-card">
+                                <img src="main-1.webp">
+                                <div>
+                                    <h5>Wild Mushroom Risotto</h5>
+                                    <p>Creamy and rich</p>
+                                    <span>$18.95</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="col-md-6" data-aos="fade-up">
+                            <div class="menu-card">
+                                <img src="starter-2.webp">
+                                <div>
+                                    <h5>Bruschetta Trio</h5>
+                                    <p>Fresh toppings starter</p>
+                                    <span>$8.95</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="menu-card">
+                                <img src="main-1.webp">
+                                <div>
+                                    <h5>Wild Mushroom Risotto</h5>
+                                    <p>Creamy and rich</p>
+                                    <span>$18.95</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="col-md-6" data-aos="fade-up">
+                            <div class="menu-card">
+                                <img src="starter-2.webp">
+                                <div>
+                                    <h5>Bruschetta Trio</h5>
+                                    <p>Fresh toppings starter</p>
+                                    <span>$8.95</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="menu-card">
+                                <img src="main-1.webp">
+                                <div>
+                                    <h5>Wild Mushroom Risotto</h5>
+                                    <p>Creamy and rich</p>
+                                    <span>$18.95</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="text-center mt-5 " data-aos="fade-up">
+                        <a href="#" class="download-menu">
+                            <i class="bi bi-file-earmark-pdf"></i> Download Full Menu
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Starters -->
+                <div class="tab-pane fade" id="starters">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="menu-card">
+                                <img src="starter-2.webp">
+                                <div>
+                                    <h5>Bruschetta Trio</h5>
+                                    <p>Delicious starter</p>
+                                    <span>$8.95</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main -->
+                <div class="tab-pane fade" id="main">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="menu-card">
+                                <img src="main-1.webp">
+                                <div>
+                                    <h5>Wild Mushroom Risotto</h5>
+                                    <p>Rich flavor</p>
+                                    <span>$18.95</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dessert -->
+                <div class="tab-pane fade" id="dessert">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="menu-card">
+                                <img src="dessert-2.webp">
+                                <div>
+                                    <h5>Chocolate Lava Cake</h5>
+                                    <p>Hot dessert</p>
+                                    <span>$9.95</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="tab-pane fade" id="drinks">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="menu-card">
+                                <img src="dessert-2.webp">
+                                <div>
+                                    <h5>Signature Cocktail</h5>
+                                    <p>Refreshing drink</p>
+                                    <span>$12.95</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+        <div class="container mt-5" data-aos="fade-up">
+
+            <!-- Heading -->
+            <div class="specials-badge mb-4">
+                <span class="fw-bold specials-title">
+                    <i class="bi bi-award"></i> Chef's Specials
+                </span>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Item 1 -->
+                <div class="col-md-6" data-aos="zoom-in">
+                    <div class="special-card">
+                        <div class="special-img">
+                            <img src="main-3.webp" class="img-fluid">
+                            <div class="badges">
+                                <span class="badge special">Special</span>
+                                <span class="badge vegan">Vegan</span>
+                            </div>
+                        </div>
+                        <div class="special-content">
+                            <h4>Mediterranean Grilled Salmon</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                            <div class="price">$24.99</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="special-card">
+                        <div class="special-img">
+                            <img src="main-7.webp" class="img-fluid">
+                            <div class="badges">
+                                <span class="badge special">Special</span>
+                                <span class="badge spicy">Spicy</span>
+                            </div>
+                        </div>
+                        <div class="special-content">
+                            <h4>Signature Ribeye Steak</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                            <div class="price">$32.99</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+    <section id="testimonials" class="testimonials py-5">
+
+        <div class="container text-center mb-5" data-aos="fade-up">
+            <h2 class="fw-bold">Testimonials</h2>
+            <p>What our clients say about us</p>
+        </div>
+
+        <div class="container" data-aos="fade-up">
+
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+
+                    <!-- Slide -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                            <div class="profile">
+                                <img src="person-f-12.webp">
+                                <h5>Saul Goodman</h5>
+                                <span>CEO</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                            <div class="profile">
+                                <img src="person-f-12.webp">
+                                <h5>Saul Goodman</h5>
+                                <span>CEO</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                            <p>Great service and amazing food quality!</p>
+                            <div class="profile">
+                                <img src="person-f-12.webp">
+                                <h5>Sara Wilsson</h5>
+                                <span>Designer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                            <p>Highly recommended restaurant!</p>
+                            <div class="profile">
+                                <img src="person-f-12.webp">
+                                <h5>Matt Brandon</h5>
+                                <span>Freelancer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                            <p>Highly recommended restaurant!</p>
+                            <div class="profile">
+                                <img src="person-f-12.webp">
+                                <h5>Matt Brandon</h5>
+                                <span>Freelancer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Pagination -->
+                <div class="swiper-pagination"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="blog py-5" data-aos="fade-up" id="chefs">
+        <div class="container">
+            <div class="card mb-5">
+                <div class="row g-0">
+                    <div class="col-md-6">
+                        <img src="showcase-7.webp" class="img-fluid rounded-start" alt="...">
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card-body">
+                            <h3>Executive Chef</h3>
+                            <h2 class="card-title">Gabriel Turner</h2>
+                            <div class="chef-awards">
+                                <span><i class="bi bi-star-fill"></i> James Beard Award</span>
+                                <span><i class="bi bi-star-fill"></i> Two Michelin Stars</span>
+                            </div>
+                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
+                                tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo. Proin gravida nibh vel
+                                velit auctor aliquet. Aenean sollicitudin, lorem quis bibendum auctor nisi elit.</p>
+                            <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="row  g-4">
+                <div class="col" cdata-aos="zoom-in" data-aos-delay="200">
+                    <div class="card h-100">
+                        <img src="chef-2.webp" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Sophia Martinez</h5>
+                            <h6>Pastry Chef</h6>
+                            <p class="card-text">This is a wider card with supporting text below as a natural lead-in to
+                                additional content. This content is a little bit longer.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="card h-100">
+                        <img src="chef-3.webp" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Marcus Chen</h5>
+                            <h6>Grill Chef</h6>
+                            <p class="card-text">This card has supporting text below as a natural lead-in to additional
+                                content.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="card h-100">
+                        <img src="chef-4.webp" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Jonathan Williams</h5>
+                            <h6>Appetizer Chef</h6>
+                            <p class="card-text">This is a wider card with supporting text below as a natural lead-in to
+                                additional content. This card has even longer content than the first to show that equal
+                                height action.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="card h-100">
+                        <img src="chef-5.webp" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Isabella Romano</h5>
+                            <h6>Dessert Chef</h6>
+                            <p class="card-text">This is a wider card with supporting text below as a natural lead-in to
+                                additional content. This card has even longer content than the first to show that equal
+                                height action.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="booking-section" id="booking">
+        <div class="container">
+
+            <div class="booking-info" data-aos="zoom-in" data-aos-delay="200">
+                <h2><i class="bi bi-calendar-check"></i> Book Your Table</h2>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper
+                    mattis.
+                </p>
+
+                <h4><i class="bi bi-clock"></i> Opening Hours</h4>
+                <p>Monday - Friday: 11:00 AM - 11:00 PM</p>
+                <p>Saturday - Sunday: 10:00 AM - 12:00 AM</p>
+
+                <h4><i class="bi bi-geo-alt"></i> Location</h4>
+                <p>1234 Main Street, Suite 100<br>Boston, MA 02110</p>
+
+                <h4><i class="bi bi-telephone"></i> Call Us</h4>
+                <p>+1 (617) 555-1234</p>
+            </div>
+
+            <div class="booking-form" data-aos="zoom-in" data-aos-delay="300">
+                <h3>Book A Table</h3>
+                <p>Please fill the form below to make a reservation</p>
+
+                <form id="bookingForm">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <input type="tel" name="phone" placeholder="Your Phone" required>
+
+                    <input type="number" name="guests" placeholder="Guests" required>
+                    <input type="date" name="date" required>
+                    <input type="time" name="time" required>
+
+                    <textarea name="message" placeholder="Special Request"></textarea>
+
+                    <button type="submit">Book Table</button>
+                </form>
+
+                <p id="status"></p>
+            </div>
+
+        </div>
+    </section>
+    <section class="gallery-section py-5" data-aos="fade-up">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Left Big Image -->
+                <div class="col-lg-8">
+                    <div class="gallery-img big-img">
+                        <img src="https://bootstrapmade.com/content/demo/NiceRestaurant/assets/img/restaurant/event-1.webp"
+                            alt="">
+                    </div>
+                </div>
+
+                <!-- Right Small Images -->
+                <div class="col-lg-4">
+                    <div class="row g-4">
+                        <div class="col-12">
+                            <div class="gallery-img small-img">
+                                <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330" alt="">
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="gallery-img small-img">
+                                <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1" alt="">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="cta-section py-5" data-aos="fade-up">
+        <div class="container">
+            <div class="cta-box d-flex flex-lg-row flex-column align-items-center justify-content-between">
+
+                <div class="cta-text text-white">
+                    <h2>Ready to plan your special event?</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean sed justo magna.
+                        Contact us today to discuss your requirements.
+                    </p>
+                </div>
+
+                <div class="mt-3 mt-lg-0">
+                    <a href="#" class="btn cta-btn">Reserve Venue</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="events-section py-5" data-aos="fade-up" id="events">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="text-white">Upcoming Featured Events</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Event 1 -->
+                <div class="col-lg-6">
+                    <div class="event-card d-flex">
+
+                        <div class="event-img position-relative">
+                            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0" class="img-fluid">
+                            <div class="date-box">
+                                <span>JUN</span>
+                                <h4>18</h4>
+                            </div>
+                        </div>
+
+                        <div class="event-content p-4">
+                            <h3>Summer Wine Festival</h3>
+
+                            <p class="meta">
+                                <i class="bi bi-clock"></i> 6:00 PM - 10:00 PM
+                                <span class="mx-2">|</span>
+                                <i class="bi bi-geo-alt"></i> Garden Terrace
+                            </p>
+
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+                            <a href="#" class="btn btn-outline-light">View Details</a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="col-lg-6">
+                    <div class="event-card d-flex">
+
+                        <div class="event-img position-relative">
+                            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0" class="img-fluid">
+                            <div class="date-box">
+                                <span>JUL</span>
+                                <h4>05</h4>
+                            </div>
+                        </div>
+
+                        <div class="event-content p-4">
+                            <h3>Gourmet Tasting Night</h3>
+
+                            <p class="meta">
+                                <i class="bi bi-clock"></i> 7:30 PM - 11:00 PM
+                                <span class="mx-2">|</span>
+                                <i class="bi bi-geo-alt"></i> Main Dining Hall
+                            </p>
+
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+                            <a href="#" class="btn btn-outline-light">View Details</a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="moments-section py-5" data-aos="fade-up">
+        <div class="container text-center">
+
+            <!-- Heading -->
+            <h2 class="text-white mb-3">Create Unforgettable Moments</h2>
+            <div class="underline mx-auto mb-4"></div>
+
+            <p class="text-light mb-5">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin gravida nibh vel velit auctor aliquet.
+            </p>
+
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-lg-4">
+                    <div class="moment-card text-center">
+                        <div class="icon-box">
+                            <i class="bi bi-calendar-heart"></i>
+                        </div>
+                        <h4>Weddings & Celebrations</h4>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <span class="badge">Up to 150 guests</span>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-4">
+                    <div class="moment-card text-center">
+                        <div class="icon-box">
+                            <i class="bi bi-building"></i>
+                        </div>
+                        <h4>Corporate Events</h4>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <span class="badge">Up to 100 guests</span>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-4">
+                    <div class="moment-card text-center">
+                        <div class="icon-box">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h4>Private Gatherings</h4>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <span class="badge">Up to 50 guests</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+   <section class="newsletter">
+    <div class="container text-center">
+        <h2>Subscribe to our newsletter</h2>
+        <p>to stay up to date on all the latest news and offers from us</p>
+
+        <div class="subscribe-box d-flex justify-content-center">
+            <input type="email" placeholder="Enter your email address">
+            <button>Subscribe</button>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row py-4">
+
+            <div class="col-md-4">
+                <h5>Contact us</h5>
+                <p><strong>E :</strong> info@yourmail.com</p>
+                <p><strong>P :</strong> +91 9876543210</p>
+            </div>
+
+            <div class="col-md-4">
+                <h5>Address</h5>
+                <p>Delhi, India</p>
+            </div>
+
+            <div class="col-md-4">
+                <h5>Opening Time</h5>
+                <p>Monday - Sunday</p>
+                <p>10am - 11pm</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="row py-4">
+            <div class="col-md-3">
+                <h6>Categories</h6>
+                <p>Pizza</p>
+                <p>Burger</p>
+                <p>Drinks</p>
+            </div>
+
+            <div class="col-md-3">
+                <h6>Resources</h6>
+                <p>Privacy Policy</p>
+                <p>Terms</p>
+                <p>Blogs</p>
+            </div>
+
+            <div class="col-md-3">
+                <h6>Follow us</h6>
+                <p><i class="bi bi-facebook"></i> Facebook</p>
+                <p><i class="bi bi-instagram"></i> Instagram</p>
+            </div>
+
+            <div class="col-md-3">
+                <h6>Payments</h6>
+                <p><i class="bi bi-credit-card"></i> Visa / MasterCard</p>
+                <p><i class="bi bi-paypal"></i> PayPal</p>
+            </div>
+        </div>
+
+        <div class="text-center pb-3">
+            <p>© 2026 Foodies Restaurant</p>
+        </div>
+    </div>
+</footer>
+<button id="topBtn">
+    <i class="bi bi-arrow-up"></i>
+</button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+    <script>
+        (function () {
+            emailjs.init("e_MPOxyuPOSqKvSjS"); // yaha apna Public Key daalo
+        })();
+
+        document.getElementById("bookingForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            emailjs.sendForm("service_jtqw32g", "template_nofddoz", this)
+                .then(function () {
+                    document.getElementById("status").innerText = "✅ Booking Successful!";
+                }, function (error) {
+                    document.getElementById("status").innerText = "❌ Error! Try again.";
+                });
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000, // animation speed
+            once: true      // ek hi baar chale
+        });
+    </script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true,
+            speed: 600,
+            autoplay: {
+                delay: 3000,
+            },
+            centeredSlides: true,
+            slidesPerView: 3,
+            spaceBetween: 20,
+
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+
+            breakpoints: {
+                320: {
+                    slidesPerView: 1,
+                    centeredSlides: false
+                },
+                768: {
+                    slidesPerView: 2,
+                    centeredSlides: false
+                },
+                1200: {
+                    slidesPerView: 3,
+                    centeredSlides: true
+                }
+            }
+        });
+    </script>
+    <script>
+const toggle = document.querySelector(".mobile-nav-toggle");
+const navmenu = document.querySelector(".navmenu");
+
+toggle.addEventListener("click", () => {
+    navmenu.classList.toggle("active");
+});
+
+// Mobile dropdown
+document.querySelectorAll(".navmenu .dropdown > a").forEach(item => {
+    item.addEventListener("click", function(e) {
+        if (window.innerWidth < 992) {
+            e.preventDefault();
+            this.parentElement.classList.toggle("open");
+        }
+    });
+});
+</script>
+<script>
+let topBtn = document.getElementById("topBtn");
+
+// Show button on scroll
+window.onscroll = function () {
+    if (document.documentElement.scrollTop > 200) {
+        topBtn.style.display = "block";
+    } else {
+        topBtn.style.display = "none";
+    }
+};
+
+// Scroll to top
+topBtn.onclick = function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+};
+</script>
+</body>
+
+</html>
